@@ -1,0 +1,24 @@
+
+/* 📁 assets/css/style.css ：換配色只改 :root */
+:root {
+  --bg-page: #f8fafc;
+  --bg-hero: #0f172a;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --text-on-hero: #f8fafc;
+  --accent-main: #2563eb;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.7;
+}
+
+.hero {
+  padding: 64px 24px 48px;
+  text-align: center;
+  background-color: var(--bg-hero);
+  color: var(--text-on-hero);
